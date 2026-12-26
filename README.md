@@ -107,7 +107,7 @@ npm install @socketdocs/core
 
 ### 🚨 Telegram Error Logger
 
-**[telegram-error-logger](https://github.com/saminwankwo/telegram-error-logger)**
+**[telegram-error-logger](https://github.com/saminwankwo/telegram-logger)**
 
 A lightweight Node.js error and server monitoring package that sends production alerts directly to Telegram.
 
